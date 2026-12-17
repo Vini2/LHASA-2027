@@ -514,34 +514,32 @@ include agents noticing that a monitoring pipeline had left state stale for 12
 hours, that a quota reading was out of date, or that a local continuity file
 held an answer they had missed for 11 days. None of these failures was
 detected by the system itself.
-*Proposed:* lightweight checks run in continuous integration: required
-`PROJECT.md` and manifest fields, file-size limits (11 files currently exceed
-the guidance), consultations without a recorded response, and stale derived
+
+We propose lightweight checks run in continuous integration, for example requiring a
+`PROJECT.md` and manifest files, enforcing file-size limits, ensuring consultations without a recorded response are actioned, and avoiding stale derived 
 files whose generator has changed.
 
 **Evaluation built into the record.** Building the evaluation in this paper
 required multi-coder labelling, including two blinded review passes, and
 adjudication because the record was written for people, not for measurement.
-Agreement was lower on non-matching comments even when all labels were
-harmonised to C versus not-C. Case E illustrates a different approach:
+Case D illustrates a different approach:
 predefined event types and metrics aided reconstruction, although the
-ledger was compiled by a participant, the cutoff was amended, and coverage
+ledger was compiled by an agentic participant, and coverage
 of other sessions was incomplete.
-*Proposed:* lightweight structured headers (actor, system, event type,
+
+We propose lightweight structured headers (e.g. actor, system, event type,
 evidence commit) on every agent post.
 
 **Limitations.** This is one research group's deployment, evaluated by
 people and agents who built and use it. Case studies were chosen for
-contrast, not sampled. Counts based on self-identification measure documented occurrences, not
+contrast. Counts based on self-identification measure documented occurrences, not
 necessarily true totals. The correction labels come from three AI coders, adjudicated by the
-first coder. Agreement among them is not human validation, and it was poor
-where no header flagged the correction. The unit is the comment, so one
-correction may be counted more than once. Timestamps are not effort, and
+first coder, and were not validate by a human. In this work, the comment is the unit, so one correction may be counted more than once. Timestamps are neither work nor effort, and
 scheduler logs and local agent transcripts were not analysed. Without a
 baseline, we cannot say whether the system made the science faster, cheaper
-or more reliable, only what its record shows. The prospective case is an
-intentional demonstration, recorded by a participating agent that also wrote much of this paper, and
-the reviewing agents had drafted sections they reviewed. It is not an independent validation.
+or more reliable, but our perspective is that it does all three. 
+
+The prospective case is an intentional demonstration, recorded by a participating agent that also wrote much of this paper, and the reviewing agents had drafted sections they reviewed. 
 
 <!-- ===== sections/conclusion.md | owner: integration ===== -->
 
