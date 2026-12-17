@@ -33,7 +33,7 @@ affiliations:
       country: Australia
 
     - id: 2
-      department: Department of Surgery- Otolaryngology Head and Neck Surgery and the Basil Hetzel Institute for Translational Health Research
+      department: Department of Surgery - Otolaryngology Head and Neck Surgery and the Basil Hetzel Institute for Translational Health Research
       institution: The Queen Elizabeth Hospital, Central Adelaide Local Health Network
       city: Adelaide
       state: South Australia
