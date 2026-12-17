@@ -476,7 +476,7 @@ propose.
 
 ## Proposals for Long Horizon Agentic Scientific Applications
 
-Based on our experiences, we have generated a series of proposals to support Long Horizon Agentic Scientific Applications, and we have implemented these in our own work. They provide mechanisms to ensure data integrity, as well as accurate accounting and later analysis of the provenance of the scientific record.
+Based on our experiences, we propose six operational principles for long-horizon agentic scientific applications. We express these principles as reusable agent instructions (typically provided in `AGENTS.md`), complemented by infrastructure-level mechanisms for identity, provenance, resource accounting, coordination, validation and evaluation.
 
 **Identity and permissions.** Agents, relayed external-AI text, and the
 investigator all post under one GitHub account, so the record cannot say who
@@ -540,6 +540,12 @@ of other sessions was incomplete.
 We propose lightweight structured headers (e.g. actor, system, event type,
 evidence commit) on every agent post.
 
+**Accumulation of durable scientific knowledge.** An important distinction in long-horizon agentic science is between recording scientific activity and accumulating scientific knowledge. Although the persistent record captures experiments, discussions, corrections and decisions, subsequent agents should not have to reconstruct established knowledge from an increasingly large collection of historical exchanges. Instead, agents should maintain a continually evolving representation of the scientific understanding of the project, including established findings, rejected hypotheses, negative results, methodological constraints and unresolved questions. Importantly, this representation must retain the provenance of the underlying evidence and distinguish established findings from provisional interpretations.
+
+We propose that agents explicitly consolidate scientific knowledge into durable project context at the conclusion of substantive investigations. Where new evidence supersedes previous conclusions, agents should update the project context (e.g. in `PROJECT.md`) while preserving the history and rationale for the change. Where lessons transcend individual projects, they should be propagated into shared agent instructions, reusable tools, or validation procedures, as illustrated in Case B. This provides a mechanism for cumulative learning without requiring modification of the underlying language models. 
+
+The objective is not simply to preserve the history of scientific discovery, but to ensure that successive agents build upon it, reducing redundant investigations and the recurrence of previously identified errors.
+
 **Limitations.** This is one research group's deployment, evaluated by
 people and agents who built and use it, and using case studies that were chosen for
 contrast. All the counts and labels were created by agents, checked by each other, but were not independently validate by a human. In this work, the comment is the unit, so one correction may be counted more than once. Timestamps are neither work nor effort, and scheduler logs and local agent transcripts were not analysed. The prospective case is an intentional demonstration, recorded by a participating agent that also wrote much of this paper, and the reviewing agents had drafted sections they reviewed. 
@@ -559,9 +565,7 @@ Agent Handoffs shows that ordinary version control and issue tracking can
 carry long-horizon, human-guided, agentic scientific workflows across AI agents,
 conversational collaborators and HPC systems. They do so by making the state
 of a question, its evidence, and its corrections durable, not by automating
-decisions. The operational record becomes provenance. It shows frequent,
-visible correction, a separate reviewer whose findings led, in documented
-cases, to withdrawing claims already reported, and work moving between supercomputers under human control. It also shows the gaps a production system for agentic science on HPC must close: identity, scheduler-linked accounting, provenance of derived artifacts, a way to reach agents without a human relay, and evaluation designed into the record
+decisions. The operational record becomes provenance. By consolidating the evolving scientific understanding into durable project context and propagating methodological lessons into shared agent policy, long-horizon agentic systems can support cumulative learning across otherwise independent sessions, agents and models. The continually enriching record shows frequent, visible corrections where agents correct themselves and each other, enabling work to move between supercomputers, and to continually remain under human control. It also shows the gaps a production system for agentic science on HPC must close: identity, scheduler-linked accounting, provenance of derived artifacts, a way to reach agents without a human relay, and evaluation designed into the record
 from the start.
 
 <!-- ===== sections/back-matter.md | owner: integration ===== -->
@@ -588,7 +592,7 @@ work and the bibliography. Codex and Antigravity each independently reviewed
 a pinned draft and blind-coded the correction sample. ChatGPT (OpenAI) was
 the external collaborator in the operational record and also conducted an
 additional editorial and methodological review of the manuscript, including
-a binary agreement re-analysis and proposed text changes. The human authors painstakingly edited the manuscript using ManuMD (citation-needed), and
+a binary agreement re-analysis and proposed text changes. The human authors painstakingly edited the manuscript using ManuMD [@Edwards_ManuMD_a_local-first_2026], and
 remain responsible for all claims, numbers and citations. The AI tools complained that they are not authors.
 <!-- TODO(authors): confirm tool list and versions, extent of use, and human verification performed. -->
 
