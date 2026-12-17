@@ -53,10 +53,10 @@ affiliations:
       state: South Australia
       country: Australia
 
-  - id: 5
-    institution: Flinders Accelerator for Microbiome Exploration
-    city: Adelaide
-    country: Australia
+    - id: 5
+      institution: Flinders Accelerator for Microbiome Exploration
+      city: Adelaide
+      country: Australia
 
 
 keywords:
