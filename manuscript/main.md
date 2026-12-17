@@ -100,11 +100,10 @@ across 20 projects and two national supercomputers, with 614 commits, 44 issues 
 Our use cases trace a cross-system handoff that led to a new GPU rendering backend under
 human-gated release, and a naming error that persisted across sessions
 before becoming shared agent policy. A prospective case follows three agents
-preparing and cross-reviewing this paper. We also surface multiple limitations that Long Horizon Agentic Scientific Applications must accomodate:
-most actor identities are not machine-readable, some decisions and prompts travel
-through unrecorded channels, conventions drift, and no baseline analyses supports
-causal claims. We distil these experiences into lessons for agentic science on HPC: identity, provenance, scheduler-aware state, authority for external actions, and
-evaluation need to be built into the record.
+preparing and cross-reviewing this paper. 
+
+We surface multiple limitations that Long Horizon Agentic Scientific Applications must accomodate and distil these experiences into proposals for working with agentic scientific applications on HPC systems surrounding identity, provenance, scheduler-aware state, authority for external actions, and
+evaluation which all need to be built into the record.
 
 <!-- ===== sections/introduction.md | owner: integration ===== -->
 
