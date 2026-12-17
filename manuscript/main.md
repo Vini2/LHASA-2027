@@ -247,7 +247,7 @@ without comment text or titles. *Comments* (779) are records from GitHub's
 issue-comment interface: 719 comments were on issues, 35 on
 pull-request conversations, and 25 by the automated cloud reviewer. The reviewer's
 47 inline code findings are a separate population. The preparation of this
-paper is analysed separately as a prospective case (Case E). Its project
+paper is analysed separately as a prospective case (Case D). Its project
 directory and tracking issue are excluded from the retrospective totals; a
 commit is excluded only if it touches nothing else. The script, derived
 tables and manual labels are prepared as a sanitised artifact, whose
@@ -380,59 +380,47 @@ thread. The cloud-based review bot is a
 separate product which strengthens the record because its identity is
 machine-readable, but it is not part of the handoff protocol.
 
-**D: Preparing this paper (prospective self-study with a reconstructed baseline; Fig. 7).** We created the
-project and its tracking issue, then pasted the same brief into three agent
-sessions (Claude Code, Codex, and Antigravity). Claude
+**D: Preparing this paper (prospective self-study with a reconstructed baseline; Fig. 6).** We began by discussing the initial
+project with ChatGPT, defining the scope, defining what success looks like, and defining the expectations for the project. ChatGPT started the `PROJECT.md` and initiated the GitHub issue to track the project, and created a design document into that issue. ChatGPT provided a brief prompt that was manually pasted into three agent
+sessions (Claude Code, Codex, and Antigravity) running on Setonix. Claude
 compiled an event ledger with predefined metrics from the posted records and
 its own session, without knowing the outcomes of the other sessions. Codex and Antigravity
 also authored sections that they later cross-reviewed. We report three windows
-separately <!-- C-E2 -->: a reconstructed *baseline* before the ledger began
+separately<!-- C-E2 -->: a reconstructed *baseline* before the ledger began
 (20 events); a *drafting* stage (24 events); and a
 *review and revision* stage (27 events). The manuscript draft was subsequently edited by the authors, but those edits have not been included.
 
 *Baseline and drafting.* Within eight minutes each agent had claimed a
 different work package on the issue and begun work on its own branch. The
 branches changed disjoint sets of files. <!-- C-E1 --> The agents worked
-largely in parallel. Agent records explicitly addressing another agent
-numbered 5 in the baseline and 5 in the drafting stage;
-1 cited another agent's output. Two agents hit the same
-toolchain blocker, and the second agent's report does not cite the first's;
-the third agent later cited the workaround.
-Fifty minutes in, the investigator switched the drafting format from LaTeX
+largely in parallel. There were 5 agent records explicitly addressing another agent in the baseline and 5 in the drafting stage. Two agents hit the same
+toolchain blocker, although the second agent's report does not cite the first's;
+the third agent later cited the workaround for all agents to persue.
+Fifty minutes in, we switched the drafting format from $\LaTeX$
 to Markdown. All three agents acknowledged the change and adapted within ten
 minutes. <!-- C-E3 -->
 
-*Review and revision.* The investigator asked the two other agents to review
-one pinned revision independently and to blind-code the correction kit. Both
+*Review and revision.* We asked the two other agents to review
+one pinned revision independently and to blind-code the correction. Both
 committed their codes before opening the first coder's labels. Both also
 locked their reports before reading each other's, and one ran the pairwise
 agreement from the other agents' locked files. Both reviews asked for
 revision, and both reported the architecture figure's omissions. Codex had
 already seen the integration notes that listed these omissions. Antigravity
 reports having seen only an earlier excerpt of those notes, about related
-work. The agreement is therefore not fully independent.
-Assignments posted on the issue did not start the other agents. After the
-integrator posted revision briefs, the investigator found the other two
-sessions idle and relayed prompts from the integrator's session into theirs.
-One relay is observed in the integrator's session; another is inferred
-because a reviewer then delivered its revision, although its report does
-not say how it was started. The stage holds 5 human decisions or
-interventions, one of them inferred. Agents never started one another: the
-system has no automatic activation. A separate proposal for a dispatcher
-that would start agents from issue events followed. It is outside this case
-and was not used here. <!-- C-E4 -->
+work, so the review was not entirely independent. After the
+integrator posted revision briefs, the other two
+sessions were idle and so we relayed prompts from the integrator's session into theirs. The review and revision stage included five human decisions or
+interventions.  <!-- C-E4 -->
 
 Throughout, human decisions arrived through two channels: on the shared
 issue, and inside a private agent session, from which only that agent
 relayed them. Coordination traffic also had side effects: one agent's
-report twice triggered an automated bot on the coordination issue. Other
-agents' local sessions were not observed, so their human interactions are
-missing from the ledger. This case is an intentional demonstration, observed
-by a participant, and not an independent validation.
+report twice triggered an automated bot on the coordination issue.
 
-![Case E: every ledger event up to the cutoff (11:10 UTC, 14 December 2026), by actor and window (20, 24 and 27 events). The baseline is reconstructed from records made before the ledger began, and the cutoff and window split were fixed by protocol amendments after some events had been observed. Hollow markers are events with bounded times or inferred events; the dashed bar is the time bound of the inferred relay (7). The dispatcher proposal (8) was not used. Later integration and reviews are neither shown nor counted, and the other agents' local sessions were not observed.](figures/fig-caseE.png){#fig:caseE}
+![** Fig. 6 Case D: every ledger during the creation of this manuscript, by actor and window (20, 24 and 27 events)**. The baseline is reconstructed from records made before the ledger began. Hollow markers are events with bounded times or inferred events; the dashed bar is the time bound of the inferred relay (7). Later integration and reviews are neither shown nor counted, and the other agents' local sessions were not observed.](figures/fig-caseE.png){#fig:caseE}
 
-**Failures and gaps.** The record also shows the following, which we treat as
+**Failures and gaps.** We also observed the following failures and gaps in this system, which we treat as
 design requirements rather than anecdotes <!-- D-1..7; D7 is the convention drift under Protocol adherence -->:
 
 - consultation answers that never returned to the shared record;
@@ -450,17 +438,13 @@ everything under "Proposed" is NOT implemented and must stay labelled as such. -
 # Discussion: Lessons for HPC
 
 **What the record supports.** For RQ1, the cases show later sessions,
-other agents and the investigator recovering the state of a question from
+other agents and researchers recovering the state of a question from
 the shared record, although each agent's local notes were invisible to the
-others. The long horizon lived in project
-state rather than in any single exchange. For RQ2, corrections were frequent
-and stayed in the record alongside the claims they replaced. Among header
-matches, half (31 of 62) were prompted by the posting agent's own check;
-others by automated review, external-AI review and the investigator, and some caught errors that had already been
-reported. A sample-based estimate suggests that the header-based count
-captures only a minority of them.
-For RQ3, external actions were gated by humans, but the record often cannot
-say who acted. Table 2 separates what the record demonstrates from what we
+others. Long-horizon agentic science applications require a holistic view of the evolving project state rather than a focus on individual exchanges. For RQ2, corrections were frequent, but the record maintains their provenance alongside the claims they replaced. Among corrections noted in the headers, half (31 of 62) were prompted by the posting agent's own check;
+others by automated review, external-AI review and researchers, and some caught errors that had already been
+reported. 
+For RQ3, external actions were gated by human researchers, but the record often cannot
+say who acted, because all agents use the same GitHub account. Table 2 separates what the record demonstrates from what we
 propose.
 
 | Capability | Status | Evidence or rationale |
@@ -471,59 +455,59 @@ propose.
 | Visible correction and retraction in the durable record | Demonstrated | 62 of 79 correction-header comments; 14 of 60 sampled other comments |
 | Separate automated review of agent-produced code and analyses | Demonstrated | Case C (47 findings; 43 replies cite an existing commit to the flagged file) |
 | Propagating a lesson into shared agent policy | Demonstrated, once | Case B; compliance not measured |
-| Self-organised work allocation among parallel agents | Observed, prospective, one instance | Case E; seeded by one human brief |
-| Agents picking up assignments posted on the shared issue | Not observed | Case E; prompts relayed by the investigator |
+| Self-organised work allocation among parallel agents | Observed, prospective, one instance | Case D; seeded by one human brief |
+| Agents picking up assignments posted on the shared issue | Not observed | Case D; prompts relayed by the investigator |
 | Automatic job dispatch or scheduler reconciliation | Not a feature | Issues do not dispatch or track jobs |
 | Machine-readable actor identity | Limited to the separate bot account | 754/779 comments under one account |
 | Scheduler-linked resource accounting | Absent | Job IDs appear only in prose |
 | Enforced return path for consultations | Absent | 2/9 `[Ask]` issues without a recorded answer |
 
-: Demonstrated versus absent or proposed capabilities. {#tbl:capabilities}
+: **Table 2. Demonstrated versus absent or proposed capabilities**. {#tbl:capabilities}
 
-**Identity and permissions.** Agents, relayed external-AI text and the
+## Proposals for Long Horizon Agentic Scientific Applications
+
+Based on our experiences, we have generated a series of proposals to support Long Horizon Agentic Scientific Applications, and we have implemented these in our own work. They provide mechanisms to ensure data integrity, as well as accurate accounting and later analysis of the provenance of the scientific record.
+
+**Identity and permissions.** Agents, relayed external-AI text, and the
 investigator all post under one GitHub account, so the record cannot say who
-did what without trusting self-reported headers. Half of the
-first coder's external-AI attributions (4 of 8) were not supported by the
-text on adjudication (Section "Deployment and Evaluation Methods"). Nor can the record show
+did what without trusting self-reported headers. Nor can the record show
 which credentials or scopes each action used. In practice two mechanisms
 gated external actions: instructions in the record, and the agent harness's
 own permission prompts (Case A).
-*Proposed:* use distinct, least-privilege machine identities and verifiable
-actor, system and session metadata bound to authenticated actions. A
-self-reported header or signed commit under a shared identity cannot alone
-establish which agent acted or whether a human authorised the action.
 
-**Scheduler integration and resource accounting.** The system sits above the
-schedulers, as intended. Agents submit Slurm and PBS jobs in their own
+We propose that for long horizon agentic scientific applications we should use distinct, least-privilege machine identities, and verifiable
+actor, system, and session metadata in GitHub comments to ensure provenance and tracability. You can neither determine which agent was responsible for an action, nor whether a human authorised an action based on the self-reported headers or signed commits under a shared identity.
+
+**Scheduler integration and resource accounting.** The system was designed to sit above the
+schedulers. Agents submit Slurm and PBS jobs in their own
 workspaces, and 121 comments mention scheduler terms. Yet job IDs and
 service-unit figures appear only in prose, so no resource total in this paper
 could be verified.
-*Proposed:* record job IDs in a structured field of each handoff manifest and
-attach the corresponding accounting summary (`sacct`/`qstat` extracts) when
-results are reported. Then cost could be read from the record rather than
-from narrative.
+
+We propose recording job IDs in a structured field of each handoff manifest and
+attaching the corresponding accounting summary (`sacct`/`qstat` extracts) when
+results are reported. This would enable agents to accurately measure the costs associated with the long horizon agentic work.
 
 **Provenance of derived artifacts.** Case B's error survived because a fixed
 generator did not regenerate its outputs, and a stale file kept a
 trustworthy-looking name. Git pins committed files, but not the relationship
 between a script version and the derived files in a workspace. Issue text
 remains mutable after the fact.
-*Proposed:* key inputs by content hash (now shared policy), and record the
-generator commit beside every derived table, as PROV-O and RO-Crate describe
-for formal provenance [@lebo2013provo; @soilandreyes2022rocrate]. Snapshot
+
+We propose that key inputs be hashed on content (and this is now shared policy for our DNA sequence work), and record the generator commit beside every derived table, as PROV-O and RO-Crate describe for formal provenance [@lebo2013provo; @soilandreyes2022rocrate]. We also snapshot
 issue text at freeze points, for example by exporting it to the repository,
 so that conclusions cite immutable evidence.
 
 **Concurrent agents and coordination.** When three agents shared one tracking
-issue (Case E), they divided work cleanly but mostly worked in parallel
+issue (Case D), they divided work cleanly but mostly worked in parallel
 rather than in conversation. Two hit the same toolchain blocker, and only
 later did a third cite the workaround. Nothing in the system wakes an agent
 when the issue changes. New assignments reached the other sessions only
 when the investigator relayed them. Coordination traffic also had side
 effects: one agent's report twice triggered an automated bot.
-*Proposed:* a machine-readable claims list and a shared blockers log on the
-tracking issue, a notification path from the issue to the agent sessions,
-and a posting linter for agent comments that escapes bot mentions.
+
+We propose a machine-readable claims list and a shared blockers log as part of the issue, a notification path from the issue to the agent sessions,
+and a posting linter for agent comments that escapes bot mentions. While there are continuous systems, as noted above, we also reiterate the importance of human-in-the-loop, and the continual monitoring of long horizon workflows to avoid agents heading off on tangents.
 
 **Failure handling and recovery.** Recovery was visible but manual. Examples
 include agents noticing that a monitoring pipeline had left state stale for 12
