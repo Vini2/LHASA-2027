@@ -542,15 +542,13 @@ We propose lightweight structured headers (e.g. actor, system, event type,
 evidence commit) on every agent post.
 
 **Limitations.** This is one research group's deployment, evaluated by
-people and agents who built and use it. Case studies were chosen for
-contrast. Counts based on self-identification measure documented occurrences, not
-necessarily true totals. The correction labels come from three AI coders, adjudicated by the
-first coder, and were not validate by a human. In this work, the comment is the unit, so one correction may be counted more than once. Timestamps are neither work nor effort, and
-scheduler logs and local agent transcripts were not analysed. Without a
-baseline, we cannot say whether the system made the science faster, cheaper
+people and agents who built and use it, and using case studies that were chosen for
+contrast. All the counts and labels were created by agents, checked by each other, but were not independently validate by a human. In this work, the comment is the unit, so one correction may be counted more than once. Timestamps are neither work nor effort, and scheduler logs and local agent transcripts were not analysed. The prospective case is an intentional demonstration, recorded by a participating agent that also wrote much of this paper, and the reviewing agents had drafted sections they reviewed. 
+
+Without a baseline, we cannot say whether the system made the science faster, cheaper
 or more reliable, but our perspective is that it does all three. 
 
-The prospective case is an intentional demonstration, recorded by a participating agent that also wrote much of this paper, and the reviewing agents had drafted sections they reviewed. 
+
 
 <!-- ===== sections/conclusion.md | owner: integration ===== -->
 
@@ -559,15 +557,12 @@ The prospective case is an intentional demonstration, recorded by a participatin
 # Conclusion
 
 Agent Handoffs shows that ordinary version control and issue tracking can
-carry long-horizon, human-guided scientific work across AI agents,
+carry long-horizon, human-guided, agentic scientific workflows across AI agents,
 conversational collaborators and HPC systems. They do so by making the state
-of a question, its evidence and its corrections durable, not by automating
-decisions. The operational record is itself evidence. It shows frequent,
+of a question, its evidence, and its corrections durable, not by automating
+decisions. The operational record becomes provenance. It shows frequent,
 visible correction, a separate reviewer whose findings led, in documented
-cases, to withdrawing claims already reported, and work moving between supercomputers under human control. It also shows the
-gaps a production system for agentic science on HPC must close: identity,
-scheduler-linked accounting, provenance of derived artifacts, a way to
-reach agents without a human relay, and evaluation designed into the record
+cases, to withdrawing claims already reported, and work moving between supercomputers under human control. It also shows the gaps a production system for agentic science on HPC must close: identity, scheduler-linked accounting, provenance of derived artifacts, a way to reach agents without a human relay, and evaluation designed into the record
 from the start.
 
 <!-- ===== sections/back-matter.md | owner: integration ===== -->
@@ -577,15 +572,15 @@ from the start.
 # Acknowledgements
 
 <!-- TODO(Rob): funding, facilities, people; confirm consent before naming anyone. -->
-This work used resources of the Pawsey Supercomputing Research Centre and
-the National Computational Infrastructure (NCI Australia).
+This work was supported by awards from the Australian Research Council DP250103825 and FL250100019. This work used resources of the Pawsey Supercomputing Research Centre and
+the National Computational Infrastructure accessed under an award from the National Competitive Merit Application Scheme to RAE.
 <!-- TODO(Rob): confirm exact acknowledgement wording required by each facility and project codes. -->
 
 # Use of AI Tools
 
 <!-- DRAFT disclosure for authors to verify against current ACM policy (see SUBMISSION.md). -->
 This paper describes a system of AI agents and was prepared with them,
-coordinated through the system described here (Case E). Claude Code
+coordinated through the system described here (Case D). Claude Code
 (Anthropic) wrote the evidence-extraction and analysis code, the evaluation
 sections, the integrated text and the first correction labels, and it
 adjudicated the coding disagreements. Codex (OpenAI) drafted the
@@ -594,9 +589,8 @@ work and the bibliography. Codex and Antigravity each independently reviewed
 a pinned draft and blind-coded the correction sample. ChatGPT (OpenAI) was
 the external collaborator in the operational record and also conducted an
 additional editorial and methodological review of the manuscript, including
-a binary agreement re-analysis and proposed text changes. The human authors
-remain responsible for all claims, numbers and citations, and for any
-verification still outstanding. AI tools are not authors.
+a binary agreement re-analysis and proposed text changes. The human authors painstakingly edited the manuscript using ManuMD (citation-needed), and
+remain responsible for all claims, numbers and citations. The AI tools complained that they are not authors.
 <!-- TODO(authors): confirm tool list and versions, extent of use, and human verification performed. -->
 
 # References
