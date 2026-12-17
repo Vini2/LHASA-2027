@@ -3,17 +3,22 @@ title: "Coordinating Long-Horizon Agentic Science with GitHub"
 
 author:
   - name: George Bouras
-    affiliations: [1, 2]
+    affiliations:
+        - ref: 1
+        - ref: 2
     orcid: "0000-0002-5885-4186"
     email: george.bouras@adelaide.edu.au
 
   - name: Sarah Beecroft
-    affiliations: [3]
+    affiliations:
+        - ref: 3
     orcid: "0000-0002-3935-2279"
     email: sarah.beecroft@csiro.au
 
   - name: Robert A. Edwards
-    affiliations: [4, 5]
+    affiliations:
+        - ref: 4
+        - ref: 5
     orcid: "0000-0001-8383-8949"
     email: robert.edwards@flinders.edu.au
     corresponding: true
