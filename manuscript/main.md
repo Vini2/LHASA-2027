@@ -341,7 +341,7 @@ review audit (C). They were chosen to show different system properties.
 records. {#tbl:cases}
 
 **A: Cross-system portability under human gating.** A Setonix agent needed
-molecular renders (ChimeraX; [@Meng2023-jg]) but had no licensed renderer. It committed the inputs,
+molecular renders (ChimeraX; [@Meng2023-jg]) but had no licensed renderer. The agent committed the inputs,
 checksums and exact commands to a branch and opened a `SETONIX → GADI` issue.
 The Gadi agent, where the software is a site module, ran a small batch job and
 committed the images to the same branch 31 minutes later. <!-- C-A1 --> To
@@ -353,40 +353,34 @@ plans (9 and 4 comments over ≈42 h): it implemented and validated a
 compute-based rendering path and audited licensing. During the audit the agent
 withdrew its own earlier provenance claim. Every outward-facing action was
 gated. Instructions relayed from the investigator first forbade external
-publication, then approved a public release. The agent declined to accept a
-third-party licence on the investigator's behalf, and its own permission
-system blocked an upstream issue filing, returning it to the human. <!-- C-A3 -->
+publication, then approved a public release.  <!-- C-A3 -->
 
-**B: A persistent error converted into durable policy** (Figure 6). An agent reported a
-failed method control, then retracted the claim 18 minutes later: the input
-labelled as the control was a different sequence hard-coded under the correct
-name. The generating script was fixed the next day, but the derived input and
+**B: A persistent error converted into durable policy** (Fig. 5). An agent reported a
+failed function, then retracted the claim 18 minutes later. In this case, the agents were handing DNA sequences, which are usually stored in a text file (called `fasta format`) where each record contains a unique identifier and a DNA sequence. Although the identifiers are required to be unique _within_ a sequence file, they are not required to be unique _between_ sequence files. The agents read two different files which had the same sequence identifier, and misunderstood the source of the sequences.
+
+Although the generating script was fixed the next day, the derived input and
 score files were not regenerated. Twenty-five days later the agent re-cited
-the retracted value from a stale row that still carried the right-looking
-label. The error was caught by a reviewer reading the durable thread, not by
-the executing agent. The response worked at three levels of durable state
-<!-- C-B1, C-B2 -->: an in-thread retraction; a project rule with a tool that
-keys sequences by content hash, itself corrected after two automated-review
-findings before merge; and an edit to the shared policy file installed into
-every CLI agent's configuration. The system "learned" only through
-human-approved edits to persistent text. We did not measure later compliance
+the retracted identifier and sequence from a stale row. The error was caught by an agentic reviewer reading the durable thread.
+
+We created three different mechanisms to ensure that duplicated sequence identifiers are not mis-appropriated
+<!-- C-B1, C-B2 -->: (i) an in-thread retraction that notes which is the correct sequence; (ii) a project rule with a tool that creates a unique identifier by hashing the DNA sequence itself (the code for this tool was also corrected after two automated-review findings before merge); and (iii) an edit to the shared policy file installed into every CLI agent's configuration that enforces that DNA sequences should _only_ and _always_ be referred to by the hash of the DNA sequence, rather than the file-provided identifier. The system "learned" only through
+human-approved edits to persistent text that fasta files are fragile. We did not measure later compliance
 with the rule.
 
-![Case B, at the abstract level cleared for publication. A claim retracted 18 minutes after it was posted resurfaced 25 days later: the generating script had been fixed the next day, but the derived files were not regenerated. A reviewer reading the durable thread caught the error. The correction then propagated at three levels of durable state: (1) the thread, (2) a project rule with a content-hash tool, whose two defects automated review found before merge, and (3) the shared policy installed into every CLI agent's configuration. Columns are ordered, not to scale. Later compliance with the rule was not measured.](figures/fig-caseB.png){#fig:caseB}
+![**Fig. 5. An abstraction of Case B**. A claim retracted 18 minutes after it was posted resurfaced 25 days later: the generating script had been fixed the next day, but the derived files were not regenerated. An agentic reviewer reading the durable thread caught the error. We propogated the correction through three levels: (1) the thread, (2) a project rule with a content-hash tool, whose two defects automated review found before merge, and (3) the shared policy installed into every CLI agent's configuration. Columns are ordered, not to scale.](figures/fig-caseB.png){#fig:caseB}
 
-**C: Automated review.** The aggregate figures are given above. Review was
-requested explicitly by comments on the pull request (29 requests), not
-triggered automatically. <!-- E09 --> In one project, successive review rounds
+**C: Automated review.** We reviewed the pull requests and issues for the analysis discussed above. The review was
+requested explicitly by comments on the pull request (29 requests). <!-- E09 --> In one project, successive review rounds
 on the project's pull requests found errors in a statistical comparison.
 After the second round, the agent withdrew as an artefact a headline claim
 it had made twice in the issue thread. After the third round, findings about
 tied values in a quantised score showed that the remaining claim was weaker
 than stated, and the agent posted a further numbered correction in the same
-thread. The bot is a
-separate product. It strengthens the record because its identity is
+thread. The cloud-based review bot is a
+separate product which strengthens the record because its identity is
 machine-readable, but it is not part of the handoff protocol.
 
-**E: Preparing this paper (prospective self-study with a reconstructed baseline; Figure 7).** The investigator created the
+**D: Preparing this paper (prospective self-study with a reconstructed baseline; Fig. 7).** We created the
 project and its tracking issue, then pasted the same brief into three agent
 sessions (Claude Code, Codex and Antigravity). The first author's agent
 compiled an event ledger with predefined metrics from the posted records and
