@@ -16,9 +16,12 @@ author:
     email: sarah.beecroft@csiro.au
 
   - name: Elizabeth A. Dinsdale
-    affiliations: [4,5]
+    affiliations:
+      - ref: 4
+      - ref: 5
     orcid: "0000-0002-2177-203X"
     email: elizabeth.dinsdale@flinders.edu.au
+
   - name: Robert A. Edwards
     affiliations:
       - ref: 4
@@ -53,13 +56,17 @@ affiliations:
     - id: 4
       department: College of Science and Engineering
       institution: Flinders University
-      city: Adelaide
+      city: Bedford Park
       state: South Australia
+      zip: 5042
       country: Australia
 
     - id: 5
-      institution: Flinders Accelerator for Microbiome Exploration
-      city: Adelaide
+      department: Flinders Accelerator for Microbiome Exploration
+      institution: Flinders University
+      city: Bedford Park
+      state: South Australia
+      zip: 5042
       country: Australia
 
 
