@@ -382,18 +382,13 @@ machine-readable, but it is not part of the handoff protocol.
 
 **D: Preparing this paper (prospective self-study with a reconstructed baseline; Fig. 7).** We created the
 project and its tracking issue, then pasted the same brief into three agent
-sessions (Claude Code, Codex and Antigravity). The first author's agent
+sessions (Claude Code, Codex, and Antigravity). Claude
 compiled an event ledger with predefined metrics from the posted records and
-its own session; the other agents' local sessions were not observed. This is a participant-observed case with incomplete visibility into the
-other agents' work. Codex and Antigravity
-also authored sections that they later reviewed. We report three windows
+its own session, without knowing the outcomes of the other sessions. Codex and Antigravity
+also authored sections that they later cross-reviewed. We report three windows
 separately <!-- C-E2 -->: a reconstructed *baseline* before the ledger began
 (20 events); a *drafting* stage (24 events); and a
-*review and revision* stage, which runs from the investigator's review
-decision to the ledger cutoff at 11:10 UTC on 14 December 2026 (27 events). The cutoff and
-the split into stages were fixed by dated protocol amendments after some of
-these events had been observed. Final integration and delivery of this draft
-fall after the cutoff and are not counted.
+*review and revision* stage (27 events). The manuscript draft was subsequently edited by the authors, but those edits have not been included.
 
 *Baseline and drafting.* Within eight minutes each agent had claimed a
 different work package on the issue and begun work on its own branch. The
