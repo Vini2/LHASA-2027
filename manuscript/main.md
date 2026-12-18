@@ -483,7 +483,7 @@ propose.
 
 ## Proposals for Long Horizon Agentic Scientific Applications
 
-Based on our experiences, we propose six operational principles for long-horizon agentic scientific applications. We express these principles as reusable agent instructions (typically provided in `AGENTS.md`), complemented by infrastructure-level mechanisms for identity, provenance, resource accounting, coordination, validation and evaluation.
+Based on our experiences, we propose seven operational principles for long-horizon agentic scientific applications. We express these principles as reusable agent instructions (typically provided in `AGENTS.md`), complemented by infrastructure-level mechanisms for identity, provenance, resource accounting, coordination, validation and evaluation.
 
 **Identity and permissions.** Agents, relayed external-AI text, and the
 investigator all post under one GitHub account, so the record cannot say who
