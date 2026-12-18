@@ -15,6 +15,13 @@ author:
     orcid: "0000-0002-3935-2279"
     email: sarah.beecroft@csiro.au
 
+  - name: Vijini Mallawaarachchi
+    affiliations:
+      - ref: 4
+      - ref: 5
+    orcid: "0000-0002-2651-8719"
+    email: vijini.mallawaarachchi@flinders.edu.au 
+
   - name: Elizabeth A. Dinsdale
     affiliations:
       - ref: 4
